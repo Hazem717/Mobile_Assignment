@@ -102,6 +102,6 @@ class MainActivity : AppCompatActivity() {
         val day = datePicker.dayOfMonth
         val month = datePicker.month + 1
         val year = datePicker.year
-        return String.format("%04d-%02d-%02d", year, month, day)
+        return String.format("%04d-%02d-%02d", year, month, day)hnhnn
     }
 }
